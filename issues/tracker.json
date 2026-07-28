@@ -1,0 +1,54 @@
+{
+  "project": "langchain-chatbot",
+  "tracker_type": "local-file",
+  "external_tracker": null,
+  "note": "当前环境无外部 issue tracker（无 gh CLI / 无 git remote / setup skill 不可用）。本索引为本地等价实现，字段与主流 tracker 对齐，待接入真实 tracker 后可一键迁移。",
+  "labels_global": ["ready-for-agent", "tracer-bullet"],
+  "issues": [
+    {
+      "id": "ISSUE-001",
+      "title": "端到端最小对话闭环",
+      "status": "todo",
+      "labels": ["ready-for-agent", "tracer-bullet", "backend", "frontend"],
+      "blocked_by": [],
+      "user_stories": ["US-2", "US-17"],
+      "file": "001-minimal-chat-loop.md"
+    },
+    {
+      "id": "ISSUE-002",
+      "title": "流式多轮 + 短期记忆",
+      "status": "todo",
+      "labels": ["ready-for-agent", "tracer-bullet", "backend", "frontend"],
+      "blocked_by": ["ISSUE-001"],
+      "user_stories": ["US-1", "US-3", "US-14", "US-19"],
+      "file": "002-streaming-memory.md"
+    },
+    {
+      "id": "ISSUE-003",
+      "title": "代码执行工具（Docker 沙箱）",
+      "status": "todo",
+      "labels": ["ready-for-agent", "tracer-bullet", "backend", "frontend", "security"],
+      "blocked_by": ["ISSUE-002"],
+      "user_stories": ["US-4", "US-5", "US-6", "US-12", "US-15"],
+      "file": "003-code-sandbox.md"
+    },
+    {
+      "id": "ISSUE-004",
+      "title": "RAG 知识库问答",
+      "status": "todo",
+      "labels": ["ready-for-agent", "tracer-bullet", "backend", "frontend", "rag"],
+      "blocked_by": ["ISSUE-002"],
+      "user_stories": ["US-9", "US-10", "US-11", "US-13"],
+      "file": "004-rag.md"
+    },
+    {
+      "id": "ISSUE-005",
+      "title": "自定义 API 工具（白名单）",
+      "status": "todo",
+      "labels": ["ready-for-agent", "tracer-bullet", "backend", "frontend", "security"],
+      "blocked_by": ["ISSUE-003"],
+      "user_stories": ["US-7", "US-8"],
+      "file": "005-custom-api.md"
+    }
+  ]
+}

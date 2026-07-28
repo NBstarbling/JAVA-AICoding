@@ -1,0 +1,7 @@
+tools:
+  - name: weather
+    description: 查询城市天气
+    method: GET
+    url: https://api.example.com/weather
+    params:
+      city: string

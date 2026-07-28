@@ -1,0 +1,11 @@
+.env
+data/vectors/*
+!data/vectors/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+__pycache__/
+*.pyc
+data/vectors-test/
+data/vectors-test2/
+frontend/node_modules/
+frontend/dist/
